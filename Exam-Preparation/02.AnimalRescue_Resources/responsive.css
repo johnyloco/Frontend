@@ -1,0 +1,30 @@
+@media (max-width: 600px) {
+    header nav{
+        display: flex;
+        flex-direction: column;
+    
+    }
+    header nav img{
+        padding-bottom: 0.8em;
+    }
+    .header-title{
+        padding: 0px;
+    }
+    .our-dogs p{
+        margin-bottom: 10px;
+    }
+    .our-dogs ul li img{
+        width: 200px;
+        height: 200px;
+    }
+
+    /* putting flex on the imtems insed */
+    .helpNeed ul{
+        display: flex;
+        flex-direction: column;
+
+
+    }
+
+
+}

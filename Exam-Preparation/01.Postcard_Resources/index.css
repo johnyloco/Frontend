@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap');
+
+body {
+    font-family: 'Gochi Hand', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    color: rgba(0, 0, 0, 0.7);
+    font-size: 0.9em;
+}
+
+/* Card container */
+.card {
+    width: 850px;
+    height: 650px;
+    background-color: #ffffff;
+    border: 1px solid #adadad;
+    border-radius: 1em;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+/* End of card container */
+
+
+/* Photo content and message sections */
+.main, .info {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.main {
+    position: relative; /* To position the image and text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #bda7a7;
+}
+
+.main img {
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+    
+}
+.message {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    right: 40px;
+    background-color: rgb(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 0.5em;
+    text-align: center;
+    height: 110px;
+}
+
+/* Remove default margin from h2  */
+h2 {
+    margin-top: 5px;
+}
+/* End of photo content and message sections */
+
+
+/* Info section */
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 40px;
+}
+author, address {
+    margin-top: 5px;
+}
+
+/* End of info section */
